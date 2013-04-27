@@ -1,2 +1,2 @@
-## [ROM]AOKP for HTC J butterfly
+## [ROM] AOKP for HTC J butterfly
 ほげほげ
