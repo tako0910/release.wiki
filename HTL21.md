@@ -14,6 +14,7 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### What NOT works
 * LED
+* NFC/FeliCa等の日本機能
 * その他色々
 
 ### Unknown
@@ -21,11 +22,19 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * GPS
 
 ### お知らせ
+・メニューキーについて
+
 メニューキー割り当てが無いので、設定のROMコントロールから、
 
 General UI -> Show Menu UI overflowのチェックボックスをONにしてください。
 
 これで画面上にメニューボタンが現れるようになります。
+
+・動画再生について
+
+動画再生中に画面の向きを変更すると、高確率でGPU描画出来なくなります。（フリーズしたように見える）
+
+もし止まってしまったら、電源ボタンを10秒ほど押してリセットするしかありません。
 
 ### 注意事項
 S-ONな人は、ROMを焼いた後にzipからboot.imgを取り出して、fastbootで焼いてください。
