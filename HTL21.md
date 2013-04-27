@@ -20,6 +20,13 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * 3G/4G
 * GPS
 
+### お知らせ
+メニューキー割り当てが無いので、設定のROMコントロールから、
+
+General UI -> Show Menu UI overflowのチェックボックスをONにしてください。
+
+これで画面上にメニューボタンが現れるようになります。
+
 ### 注意事項
 S-ONな人は、ROMを焼いた後にzipからboot.imgを取り出して、fastbootで焼いてください。
 
