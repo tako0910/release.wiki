@@ -1,6 +1,8 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] [aokp_dlxj_unofficial_2013-04-27.zip](http://kie.nu/ZEI)
 
+Mirror(Thanks! @miz_hi) [aokp_dlxj_unofficial_2013-04-27.zip](ftp://miz-hi.net/aokp_dlxj_unofficial_2013-04-27.zip)
+
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### Changelog
