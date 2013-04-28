@@ -18,7 +18,7 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * その他色々
 
 ### Unknown
-* 3G/4G
+* 3G/4G（APNを直接書き込めば動くらしい。次回リリース時に調整予定。）
 * GPS
 
 ### お知らせ
