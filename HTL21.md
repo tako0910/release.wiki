@@ -31,6 +31,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * GPS
 
 ### お知らせ
+・Sweep2Wakeについて
+
+[http://gadget.takoweb.com/htl21-sweep2wake/](http://gadget.takoweb.com/htl21-sweep2wake/)の「ソフトウェアの導入」の項目から進めれば有効になります。
+
 ・動画再生について
 
 動画再生中に画面の向きを変更すると、高確率でGPU描画出来なくなります。（フリーズしたように見える）
