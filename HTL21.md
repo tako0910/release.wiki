@@ -4,6 +4,14 @@
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### Changelog
+2013/05/0x（準備中）
+* Wi-Fiが5Ghz帯を掴めない問題を修正
+* OC/UCに試験的対応（192Mhz～1.7Ghz）
+* カーネルをLinaroでコンパイル
+* FeliCa/OneSeg等のサービスを追加（アプリは追加していません/追加しても動きません/誰か直して）
+* メニューキーを右端のボタンに強制割り当て
+* adb有効化
+
 2013/04/27
 * とりあえず公開
 
@@ -14,22 +22,15 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### What NOT works
 * LED
+* Wi-Fiテザリング
 * NFC/FeliCa等の日本機能
 * その他色々
 
 ### Unknown
-* 3G/4G（APNを直接書き込めば動くらしい。次回リリース時に調整予定。）
+* 3G/4G
 * GPS
 
 ### お知らせ
-・メニューキーについて
-
-メニューキー割り当てが無いので、設定のROMコントロールから、
-
-General UI -> Show Menu UI overflowのチェックボックスをONにしてください。
-
-これで画面上にメニューボタンが現れるようになります。
-
 ・動画再生について
 
 動画再生中に画面の向きを変更すると、高確率でGPU描画出来なくなります。（フリーズしたように見える）
