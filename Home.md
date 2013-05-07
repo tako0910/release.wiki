@@ -2,3 +2,5 @@
 
 ## HTL21 (HTC J butterfly)
 [AOKP](https://github.com/tako0910/release/wiki/HTL21_AOKP)
+
+[P.A.C Man](https://github.com/tako0910/release/wiki/PAC-man)
