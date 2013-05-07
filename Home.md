@@ -1,4 +1,4 @@
 ビルド済みカーネルやROM等を公開予定。
 
-## HTC
-[HTL21 (HTC J butterfly) [DELUXE_J]](https://github.com/tako0910/release/wiki/HTL21)
+## HTL21 (HTC J butterfly)
+[AOKP](https://github.com/tako0910/release/wiki/HTL21_AOKP)
