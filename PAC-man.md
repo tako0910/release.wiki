@@ -1,5 +1,5 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
+[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
