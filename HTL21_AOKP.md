@@ -1,12 +1,18 @@
 ## [ROM] AOKP for HTC J butterfly
-[Experimental] [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
+[Experimental] [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+
+ [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
+
  [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/05/09
+* LED対応
+
 2013/05/06
 * Wi-Fiが5Ghz帯を掴めない問題を修正
 * OC/UCに試験的対応（192Mhz～1.7Ghz）
@@ -26,7 +32,6 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * など、基本的な機能
 
 ### What NOT works
-* LED
 * Wi-Fiテザリング
 * NFC/FeliCa等の日本機能
 * その他色々
