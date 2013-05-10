@@ -1,15 +1,20 @@
 ## [ROM] AOKP for HTC J butterfly
-[Experimental] [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
+[Experimental] 
+* [aokp_dlxj_unofficial_2013-05-11.zip](http://www.androidfilehost.com/?fid=22946563261203474)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
- [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
-
- [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
+* [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
+* [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
+* [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/05/11
+* 05/11時点でのAOKP最新ソースコード
+* 起動時のクロックを定格(1.5Ghz)に修正
+
 2013/05/09
 * LED対応
 
