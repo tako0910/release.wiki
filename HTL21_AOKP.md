@@ -1,16 +1,20 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] 
-* [aokp_dlxj_unofficial_2013-05-11.zip](http://www.androidfilehost.com/?fid=22946563261203474)
+* [aokp_dlxj_unofficial_2013-05-12.zip（準備中）](http://www.androidfilehost.com/?fid=XXX)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+* [aokp_dlxj_unofficial_2013-05-11.zip](http://www.androidfilehost.com/?fid=22946563261203474)
 * [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
 * [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
 * [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/05/12
+* カメラ対応
+
 2013/05/11
 * 05/11時点でのAOKP最新ソースコード
 * 起動時のクロックを定格(1.5Ghz)に修正
@@ -46,6 +50,8 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * GPS
 
 ### お知らせ
+・フィードバック大歓迎。[@tako0910](https://twitter.com/tako0910)までどうぞ。
+
 ・Sweep2Wakeについて
 
 [http://gadget.takoweb.com/htl21-sweep2wake/](http://gadget.takoweb.com/htl21-sweep2wake/)の「ソフトウェアの導入」の項目から進めれば有効になります。
