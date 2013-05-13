@@ -1,9 +1,19 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
+[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130513-234306.zip](http://www.androidfilehost.com/?fid=22946563261203948)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
+(Old Version)
+
+[dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
+
 ### Changelog
+2013/05/13
+* 05/13時点でのP.A.C最新ソースコード
+* LED対応
+* 起動時のクロックを定格(1.5Ghz)に修正
+* Wi-Fiテザリング項目を復活（ただし実際にはまだ機能しない模様）
+
 2013/05/07
 * とりあえず公開。現状動く機能はAOKPと同等、要するに日本機能などは動かない。
 * CM+AOKP+ParanoidなROMなので、いじれる範囲は結構広くなります。
@@ -14,16 +24,18 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * など、基本的な機能
 
 ### What NOT works
-* LED
 * Wi-Fiテザリング
 * NFC/FeliCa等の日本機能
 * その他色々
 
 ### Unknown
-* 3G/4G（多分動く）
 * GPS
 
 ### よくありそうな質問
+・HTCロゴから先に進まない
+
+画面を適当にタップしてると先に進みます。
+
 ・ソフトウェアキーを消したい
 
 設定→Hybrid properties→ParanoidAndroidの設定→インターフェース→ナビゲーションバーを0％に。
