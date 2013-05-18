@@ -1,13 +1,27 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130513-234306.zip](http://www.androidfilehost.com/?fid=22946563261203948)
+[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130518-184525.zip](http://www.androidfilehost.com/?fid=22964708692721773)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+[dlxj_PAC_JB_4.2.2-v22.1.1_20130513-234306.zip](http://www.androidfilehost.com/?fid=22946563261203948)
+
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
 
 ### Changelog
+2013/05/18
+* 05/18時点でのP.A.C最新ソースコード
+* オーディオ周りの調整
+* 通信周りの調整
+* カメラ周りの調整
+* GPU最低クロック数の上昇
+* DPIを480まで弄れるよう修正
+* その他色々
+* （Paranoidから設定をリセットするか個別にDPIを480に修正すれば、隙間が空く問題が修正できます）
+* （調整とは、必ずしも性能が向上した事を意味しません、実験的要素です）
+* （今回の修正には@capliozさんに色々と助けていただきました）
+
 2013/05/13
 * 05/13時点でのP.A.C最新ソースコード
 * LED対応
