@@ -1,17 +1,27 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] 
-* [aokp_dlxj_unofficial_2013-05-12.zip](http://www.androidfilehost.com/?fid=22946563261203654)
+* [aokp_dlxj_unofficial_2013-05-23.zip](http://www.androidfilehost.com/?fid=22964708692722632)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+* [aokp_dlxj_unofficial_2013-05-12.zip](http://www.androidfilehost.com/?fid=22946563261203654)
 * [aokp_dlxj_unofficial_2013-05-11.zip](http://www.androidfilehost.com/?fid=22946563261203474)
 * [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
 * [aokp_dlxj_unofficial_2013-05-06.zip](http://www.androidfilehost.com/?fid=22946563261202749)
 * [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/05/23
+* オーディオ周りの調整
+* 通信周りの調整
+* カメラ周りの調整
+* GPU最低クロック数の上昇
+* Bluetooth周りの調整（BT Audioは直ってない）
+* Wake時に暗くなることがある問題を解決したつもり
+* （調整とは必ずしも性能が向上したことを意味しない。実験的要素を含みます）
+
 2013/05/12
 * カメラ対応
 
