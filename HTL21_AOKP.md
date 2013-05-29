@@ -55,17 +55,16 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * とりあえず公開
 
 ### What works
+* 3G/4G
 * Wi-Fi
 * Bluetooth
 * など、基本的な機能
 
 ### What NOT works
-* Wi-Fiテザリング
 * NFC/FeliCa等の日本機能
 * その他色々
 
 ### Unknown
-* 3G/4G
 * GPS
 
 ### お知らせ
