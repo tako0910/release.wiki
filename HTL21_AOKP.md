@@ -1,11 +1,12 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] 
-* [aokp_dlxj_unofficial_2013-05-23.zip](http://www.androidfilehost.com/?fid=22964708692722632)
+* [aokp_dlxj_unofficial_2013-05-30.zip](http://www.androidfilehost.com/?fid=22979706399752675)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+* [aokp_dlxj_unofficial_2013-05-23.zip](http://www.androidfilehost.com/?fid=22964708692722632)
 * [aokp_dlxj_unofficial_2013-05-12.zip](http://www.androidfilehost.com/?fid=22946563261203654)
 * [aokp_dlxj_unofficial_2013-05-11.zip](http://www.androidfilehost.com/?fid=22946563261203474)
 * [aokp_dlxj_unofficial_2013-05-09.zip](http://www.androidfilehost.com/?fid=22946563261203322)
@@ -13,6 +14,14 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/05/30
+* 通信周りの調整
+* GPU周りの調整
+* BluetoothがHIDに対応（実は05/23で対応済）
+* Wi-Fiテザリングが出来ない問題を修正
+* 動画再生時に画面回転するとフリーズする問題を修正
+* その他色々
+
 2013/05/23
 * オーディオ周りの調整
 * 通信周りの調整
@@ -66,11 +75,6 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 [http://gadget.takoweb.com/htl21-sweep2wake/](http://gadget.takoweb.com/htl21-sweep2wake/)の「ソフトウェアの導入」の項目から進めれば有効になります。
 
-・動画再生について
-
-動画再生中に画面の向きを変更すると、高確率でGPU描画出来なくなります。（フリーズしたように見える）
-
-もし止まってしまったら、電源ボタンを10秒ほど押してリセットするしかありません。
 
 ### 注意事項
 S-ONな人は、ROMを焼いた後にzipからboot.imgを取り出して、fastbootで焼いてください。
