@@ -1,15 +1,25 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130518-184525.zip](http://www.androidfilehost.com/?fid=22964708692721773)
+[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130530-013405.zip](http://www.androidfilehost.com/?fid=22979706399752692)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+
+[dlxj_PAC_JB_4.2.2-v22.1.1_20130518-184525.zip](http://www.androidfilehost.com/?fid=22964708692721773)
 
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130513-234306.zip](http://www.androidfilehost.com/?fid=22946563261203948)
 
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
 
 ### Changelog
+2013/05/30
+* 通信周りの調整
+* GPU周りの調整
+* BluetoothがHIDに対応（実は05/23で対応済）
+* Wi-Fiテザリングが出来ない問題を修正
+* 動画再生時に画面回転するとフリーズする問題を修正
+* その他色々
+
 2013/05/18
 * 05/18時点でのP.A.C最新ソースコード
 * オーディオ周りの調整
@@ -34,12 +44,11 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * CM+AOKP+ParanoidなROMなので、いじれる範囲は結構広くなります。
 
 ### What works
-* Wi-Fi
+* 3G/4G/Wi-Fi
 * Bluetooth
 * など、基本的な機能
 
 ### What NOT works
-* Wi-Fiテザリング
 * NFC/FeliCa等の日本機能
 * その他色々
 
