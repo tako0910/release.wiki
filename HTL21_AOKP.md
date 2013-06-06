@@ -1,11 +1,12 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] 
-* [aokp_dlxj_unofficial_2013-05-31.zip](http://www.androidfilehost.com/?fid=22979706399752975)
+* [aokp_dlxj_unofficial_2013-06-07.zip](http://www.androidfilehost.com/?fid=22979706399754865)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+* [aokp_dlxj_unofficial_2013-05-31.zip](http://www.androidfilehost.com/?fid=22979706399752975)
 * [aokp_dlxj_unofficial_2013-05-30.zip](http://www.androidfilehost.com/?fid=22979706399752675)
 * [aokp_dlxj_unofficial_2013-05-23.zip](http://www.androidfilehost.com/?fid=22964708692722632)
 * [aokp_dlxj_unofficial_2013-05-12.zip](http://www.androidfilehost.com/?fid=22946563261203654)
@@ -15,6 +16,12 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/06/07
+* 06/07時点でのAOKP最新ソースコード
+* GPS周りの調整
+* 通信周りの調整
+* サウンド周りの調整
+
 2013/05/31
 * OC/UCの廃止（相当数の個体が起動できなくなるらしいので。）
 * GPUドライバの更新
