@@ -1,9 +1,11 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [dlxj_PAC_JB_4.2.2-v22.1.1_20130607-024723.zip](http://www.androidfilehost.com/?fid=22979706399754874)
+[Experimental] [dlxj_PAC_JB_4.2.2-v22.4.0_20130609-184907.zip](http://www.androidfilehost.com/?fid=22979706399755522)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+
+[dlxj_PAC_JB_4.2.2-v22.1.1_20130607-024723.zip](http://www.androidfilehost.com/?fid=22979706399754874)
 
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130531-165944.zip](http://www.androidfilehost.com/?fid=22979706399752977)
 
@@ -16,6 +18,14 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
 
 ### Changelog
+2013/06/09
+* 06/09時点でのPAC最新ソースコード
+* GPU周りを大幅にアップデート
+* CPU周りの調整
+* Wi-Fiドライバのアップデート
+* オーディオ周りも（ｒｙ
+* （アップデート，調整=改善ではないです。何がどうなったのかはあまり把握してません...）
+
 2013/06/07
 * 06/07時点でのPAC最新ソースコード
 * GPS周りの調整
