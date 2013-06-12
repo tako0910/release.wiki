@@ -1,9 +1,11 @@
 ## [ROM] P.A.C. Man for HTC J butterfly
-[Experimental] [dlxj_PAC_JB_4.2.2-v22.4.0_20130609-184907.zip](http://www.androidfilehost.com/?fid=22979706399755522)
+[Experimental] [dlxj_PAC_JB_4.2.2-v23.0.0_20130613-031737.zip](http://www.androidfilehost.com/?fid=22979706399756129)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+
+[dlxj_PAC_JB_4.2.2-v22.4.0_20130609-184907.zip](http://www.androidfilehost.com/?fid=22979706399755522)
 
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130607-024723.zip](http://www.androidfilehost.com/?fid=22979706399754874)
 
@@ -18,6 +20,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 [dlxj_PAC_JB_4.2.2-v22.1.1_20130507-152559.zip](http://www1.axfc.net/uploader/so/2894744)
 
 ### Changelog
+2013/06/13
+* 06/13時点でのPAC最新ソースコード
+* HALO対応
+
 2013/06/09
 * 06/09時点でのPAC最新ソースコード
 * GPU周りを大幅にアップデート
