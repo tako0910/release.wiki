@@ -1,11 +1,12 @@
 ## [ROM] AOKP for HTC J butterfly
 [Experimental] 
-* [aokp_dlxj_unofficial_2013-06-09.zip](http://www.androidfilehost.com/?fid=22979706399755521)
+* [aokp_dlxj_unofficial_2013-06-23.zip](http://www.androidfilehost.com/?fid=23017610006233167)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
 
+* [aokp_dlxj_unofficial_2013-06-09.zip](http://www.androidfilehost.com/?fid=22979706399755521)
 * [aokp_dlxj_unofficial_2013-06-07.zip](http://www.androidfilehost.com/?fid=22979706399754865)
 * [aokp_dlxj_unofficial_2013-05-31.zip](http://www.androidfilehost.com/?fid=22979706399752975)
 * [aokp_dlxj_unofficial_2013-05-30.zip](http://www.androidfilehost.com/?fid=22979706399752675)
@@ -17,6 +18,12 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * [aokp_dlxj_unofficial_2013-04-27.zip](http://www.androidfilehost.com/?fid=22926241640219951)
 
 ### Changelog
+2013/06/23
+* 06/23時点でのAOKP最新ソースコード
+* Bluetooth関連の調整（主に電源管理周り？）
+* 音声関連の調整
+* 通信関連の調整
+
 2013/06/09
 * 06/09時点でのAOKP最新ソースコード
 * CMのソースがRC5になった
