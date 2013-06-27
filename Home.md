@@ -6,4 +6,4 @@
 [P.A.C Man](https://github.com/tako0910/release/wiki/PAC-man)
 
 ## HTL22 (HTC J One)
-[CyanogenMod](https://github.com/tako0910/release/wiki/HTL22_CM)
+[CyanogenMod](https://github.com/tako0910/release/wiki/HTL22_CyanogenMod)
