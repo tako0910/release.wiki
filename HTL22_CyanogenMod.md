@@ -1,13 +1,16 @@
 ## [ROM] CyanogenMod for HTC J butterfly
 [Experimental] 
-* [cm-10.1-20130628-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23017610006234169)
+* [cm-10.1-20130628_2-UNOFFICIAL-m7wlj.zip](http://www1.axfc.net/uploader/so/2948885.zip)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
-* （なし）
+* [cm-10.1-20130628-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23017610006234169)
 
 ### Changelog
+2013/06/28(_2)
+* 外部SDが読めない不具合を修正
+
 2013/06/28
 * とりあえず公開
 
