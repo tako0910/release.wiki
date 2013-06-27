@@ -4,3 +4,6 @@
 [AOKP](https://github.com/tako0910/release/wiki/HTL21_AOKP)
 
 [P.A.C Man](https://github.com/tako0910/release/wiki/PAC-man)
+
+## HTL22 (HTC J One)
+[CyanogenMod](https://github.com/tako0910/release/wiki/HTL22_CM)
