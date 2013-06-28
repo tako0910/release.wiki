@@ -1,4 +1,4 @@
-## [ROM] CyanogenMod for HTC J butterfly
+## [ROM] CyanogenMod for HTC J One
 [Experimental] 
 * [cm-10.1-20130628_2-UNOFFICIAL-m7wlj.zip](http://www1.axfc.net/uploader/so/2948885.zip)
 
