@@ -1,13 +1,19 @@
 ## [ROM] CyanogenMod for HTC J One
 [Experimental] 
-* [cm-10.1-20130628_2-UNOFFICIAL-m7wlj.zip](http://www1.axfc.net/uploader/so/2948885.zip)
+* [cm-10.1-20130712-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23043426517778758)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+* [cm-10.1-20130628_2-UNOFFICIAL-m7wlj.zip](http://www1.axfc.net/uploader/so/2948885.zip)
 * [cm-10.1-20130628-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23017610006234169)
 
 ### Changelog
+2013/07/12
+* 07/12時点でのCyanogenMod最新ソースコード
+* BT/Wi-Fi周りの調整
+* 話題の、99％の脆弱性に対処
+
 2013/06/28(_2)
 * 外部SDが読めない不具合を修正
 
