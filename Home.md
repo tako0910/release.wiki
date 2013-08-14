@@ -9,3 +9,5 @@
 
 ## HTL22 (HTC J One)
 [CyanogenMod](https://github.com/tako0910/release/wiki/HTL22_CyanogenMod)
+
+[ROM Convert Tool](https://github.com/tako0910/release/wiki/HTL22_ROMConvertTool)
