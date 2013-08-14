@@ -4,7 +4,7 @@
 * [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)
 
 ### これは何？ (What's this?)
-いわゆる、一撃とか言う奴です。
+いわゆる、一撃と呼ばれる物です。
 
 CM系の海外版ROMをHTL22(HTC J One)で使えるように変換するツールです。
 
