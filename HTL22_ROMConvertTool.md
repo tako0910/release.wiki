@@ -1,0 +1,71 @@
+## [Tool] HTL22 ROM Convert Tool
+### Download
+[Experimental] 
+* [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)
+
+### これは何？ (What's this?)
+いわゆる、一撃とか言う奴です。
+
+CM系の海外版ROMをHTL22(HTC J One)で使えるように変換するツールです。
+
+現行バージョンでは、Sense系ROMには対応していません。
+
+───
+
+This is ROM converter.
+
+Can convert CM-based ROM for m7, m7att, m7tmo, m7ul, m7spr to m7wlj(HTL22, HTC J One).
+
+Sense-based ROM can't convert in present version.
+
+### 使い方 (How to use)
+* Windows
+
+`convert.exe zipfile version [network]`
+
+* Mac, Linux
+
+`convert.pl zipfile version [network]`
+
+zipfileには変換元となる海外版ROMを指定します。
+
+versionは、Android4.2.2（cm10.1）の場合は42を、Android4.3（cm10.2）の場合は43を指定します。
+
+networkは、CDMAで使う場合は1を、GSM/WCDMAで使う場合は2を指定します。指定されなかった場合は1が指定されます。
+
+（もちろん、HTL22はSIMロックが掛かっていますから、通常利用の場合は1しか使用できません。）
+
+───
+
+zipfile -> rom file path
+
+version -> if Android 4.2.2(cm-10.1), set 42 or Android 4.3(cm-10.2), set 43.
+
+network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
+(HTL22 is sim-locked, so normal HTL22 device can set only 1.)
+
+* 使用例 (For example)
+
+`convert.exe C:\Users\tako0910\Downloads\rom.zip 42 1`
+
+`./convert.pl ../rom.zip 43 2`
+
+### 現状の仕様
+* 日本機能は利用不可。（Japanese original function[NFC, FeliCa, IrDA, etc...] can't work.）
+
+* 色々不安定ですが、cm-10.2はどんどんコードが変わっていくため、特に不安定です。（very very unstable）
+
+### お知らせ
+* Javaがインストールされているかつ、パスが通っていないと使用できません。
+
+* Linuxで使う場合、7zaにパスが通っていないと使用できません。
+
+Ubuntuの場合は、`sudo apt-get install p7zip-full`等で行けると思います。
+
+* LinuxでCan't locate Archive/Zip.pm等と言われる場合は、`sudo cpan -fi Archive::Zip`で
+解消できると思います。
+
+### 注意事項
+全ては自己責任でお願いします。
+
+AT YOUR OWN LISK!!
