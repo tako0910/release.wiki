@@ -3,6 +3,7 @@
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
+
 (Old Version)
 [dlxj_PAC_JB_4.2.2-v23.0.0_20130712-155707.zip](http://www.androidfilehost.com/?fid=23043426517778742)
 
