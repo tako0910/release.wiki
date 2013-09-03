@@ -1,12 +1,33 @@
+## [ROM] CyanogenMod 10.1 for HTC J butterfly
+[Experimental] 
+* [cm-10.1-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004752)
+
+gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
+
+### Changelog
+2013/09/03
+* とりあえず公開
+
 ## [ROM] CyanogenMod 10.2 for HTC J butterfly
 [Experimental] 
+* [cm-10.2-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004755)
+
+（Old Version)
 * [cm-10.2-20130805-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877489998145)
 
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/09/03
+* まあ細かいことは気にしない方針で。
+* 頻繁にプチフリする。
+
 2013/08/05
 * とりあえず公開
+
+
+***
+
 
 ### What works
 * Wi-Fi
@@ -16,10 +37,6 @@ gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すれ
 ### What NOT works
 * NFC/FeliCa等の日本機能
 * その他色々
-
-### Unknown
-* 3G/LTE
-* 色々
 
 ### お知らせ
 ・フィードバック大歓迎。[@tako0910](https://twitter.com/tako0910)までどうぞ。
