@@ -1,14 +1,18 @@
-## [ROM] CyanogenMod for HTC J One
+## [ROM] CyanogenMod 10.1 for HTC J One
 [Experimental] 
-* [cm-10.1-20130712-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23043426517778758)
+* [cm-10.1-20130903-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23060877490004741)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Version)
+* [cm-10.1-20130712-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23043426517778758)
 * [cm-10.1-20130628_2-UNOFFICIAL-m7wlj.zip](http://www1.axfc.net/uploader/so/2948885.zip)
 * [cm-10.1-20130628-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23017610006234169)
 
 ### Changelog
+2013/09/03
+* いろいろ。
+
 2013/07/12
 * 07/12時点でのCyanogenMod最新ソースコード
 * BT/Wi-Fi周りの調整
@@ -20,8 +24,20 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 2013/06/28
 * とりあえず公開
 
+## [ROM] CyanogenMod 10.2 for HTC J One
+[Experimental] 
+* [cm-10.2-20130903-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23060877490004740)
+
+gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
+
+### Changelog
+2013/09/03
+* とりあえず公開
+
+***
+
 ### What works
-* auLTE
+* 3G/4G
 * Wi-Fi
 * Bluetooth
 * など、基本的な機能
@@ -30,15 +46,19 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * NFC/FeliCa等の日本機能
 * その他色々
 
-### Unknown
-* 色々
-
 ### お知らせ
 ・フィードバック大歓迎。[@tako0910](https://twitter.com/tako0910)までどうぞ。
 
-### 注意事項
-完全な人柱版。NV情報がおかしくなっても責任とれません（無いとは思うけど、Jの時にNV情報が書き換わったことがあるので。）
+### よくありそうな質問
+・SIMが読めなくなった、データ通信が出来ない！ROM戻しても、RUUしてもなおらない！
 
-他にもどんな未知の不具合が含まれているか分かりません！
+「設定」→無線とネットワーク欄の「その他」→「モバイルネットワーク」→「CDMA登録」で、
+
+RUIM/SIMとNVが選択肢にあって、もしNVが選択されている場合、RUIM/SIMを選択し、再起動してみてください。
+
+### 注意事項
+完全な人柱版。何があっても責任とりません。
+
+どんな未知の不具合が含まれているか分かりません！
 
 導入は自己責任で。AT YOUR OWN LISK!!
