@@ -1,7 +1,24 @@
 ## [Tool] HTL22 ROM Convert Tool
 ### Download
-[Experimental] 2013/08/15
-* [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)
+新しいバージョンが良いというわけではなく、ROMのリリース日時に近いバージョンを選ぶと良いと思われます。
+
+うまくいかない場合、別のバージョンを試してみてください。
+
+───
+
+It's not always the case that newer version is good.
+
+You should choose nearly the version of ROM.
+
+If something is wrong, please try another version.
+
+***
+
+[Experimental] 2013/09/08
+* [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
+
+(Another Version)
+* [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)　[20130815, Ver0.01]
 
 ### これは何？ (What's this?)
 いわゆる、一撃と呼ばれる物です。
@@ -53,9 +70,7 @@ network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 ### 現状の仕様
 * 日本機能は利用不可。（Japanese original function[NFC, FeliCa, IrDA, etc...] can't work.）
 
-* 色々不安定ですが、cm-10.2はどんどんコードが変わっていくため、特に不安定です。（very very unstable）
-
-* cm-10.2ではhTCロゴが使用不可です（本家に追従した結果です、じきに直ると思います）。
+* cm-10.2では本家の意向により、hTCロゴが使用不可になりました。
 
 ### お知らせ
 * Javaがインストールされているかつ、パスが通っていないと使用できません。
