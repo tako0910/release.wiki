@@ -14,10 +14,13 @@ If something is wrong, please try another version.
 
 ***
 
-[Experimental] 2013/09/08
-* [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
+[Experimental] 2013/09/15
+* [HTL22convert_20130915.zip](http://www.androidfilehost.com/?fid=23134718111252948)
+
+・KDDIのAPNが入っていなかったので追加。他は0908と変わりません。
 
 (Another Version)
+* [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
 * [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)　[20130815, Ver0.01]
 
 ### これは何？ (What's this?)
