@@ -18,17 +18,22 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J butterfly
 [Experimental] 
-* [cm-10.2-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004755)
+* [cm-10.2-20130926-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23134718111255779)
 
 （Old Version)
+* [cm-10.2-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004755)
 * [cm-10.2-20130805-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877489998145)
 
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/09/26
+* カーネルがM7ベースになった
+* プチフリなおったかも
+
 2013/09/03
-* まあ細かいことは気にしない方針で。
-* 頻繁にプチフリする。
+* まあ細かいことは気にしない方針で
+* 頻繁にプチフリする
 
 2013/08/05
 * とりあえず公開
