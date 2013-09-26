@@ -1,10 +1,18 @@
 ## [ROM] CyanogenMod 10.1 for HTC J butterfly
 [Experimental] 
+* [cm-10.1-20130926-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23134718111255780)
+
+(Old Versions)
+
 * [cm-10.1-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004752)
+
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### Changelog
+2013/09/26
+* 09/26時点での最新ソースコードでビルド
+
 2013/09/03
 * とりあえず公開
 
