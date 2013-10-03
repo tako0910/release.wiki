@@ -12,7 +12,7 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ### Changelog
 2013/10/03
-* タッチパネルとか描画関連とかCPU周りとか。
+* 10/03時点での最新ソースコードでビルド
 
 2013/09/26
 * 09/26時点での最新ソースコードでビルド
@@ -22,15 +22,19 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J butterfly
 [Experimental] 
-* [cm-10.2-20130926-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23134718111255779)
+* [cm-10.2-20131003-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23159073880933473)
 
 （Old Version)
+* [cm-10.2-20130926-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23134718111255779)
 * [cm-10.2-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004755)
 * [cm-10.2-20130805-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877489998145)
 
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/10/03
+* タッチパネルとか描画関連とかCPU周りとか弄りました。
+
 2013/09/26
 * カーネルがM7ベースになった
 * プチフリなおったかも
