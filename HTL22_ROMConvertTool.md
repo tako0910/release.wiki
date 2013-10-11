@@ -15,11 +15,18 @@ If something is wrong, please try another version.
 ***
 
 [Experimental] 2013/09/15
-* [HTL22convert_20130915.zip](http://www.androidfilehost.com/?fid=23134718111252948)
+* [HTL22convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935563)
 
-・KDDIのAPNが入っていなかったので追加。他は0908と変わりません。
+・カーネルではS2W/hTCロゴボタンを有効化出来るようにしましたが、フロントエンドが無いです。
+
+　一応、各種値を直接弄ってやれば機能すると思います。（未確認）
+
+　※参考：[http://gadget.takoweb.com/htl22-htc-logo](http://gadget.takoweb.com/htl22-htc-logo)
+
+　（init.d等作っても多分読み込まないので機能しません。）
 
 (Another Version)
+* [HTL22convert_20130915.zip](http://www.androidfilehost.com/?fid=23134718111252948)
 * [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
 * [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)　[20130815, Ver0.01]
 
