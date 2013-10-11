@@ -1,10 +1,11 @@
 ## [ROM] CyanogenMod 10.1 for HTC J One
 [Experimental] 
-* [cm-10.1-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933482)
+* [cm-10.1-20131011-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880935491)
 
 gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 (Old Versions)
+* [cm-10.1-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933482)
 * [cm-10.1-20130926-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23134718111255822)
 * [cm-10.1-20130903-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23060877490004741)
 * [cm-10.1-20130712-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23043426517778758)
@@ -12,6 +13,9 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 * [cm-10.1-20130628-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23017610006234169)
 
 ### Changelog
+2013/10/11
+* 10/11時点での最新ソースコードでビルド
+
 2013/10/03
 * 10/03時点での最新ソースコードでビルド
 
@@ -34,15 +38,19 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J One
 [Experimental] 
-* [cm-10.2-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933487)
+* [cm-10.2-20131011-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880935492)
 
 (Old Versions)
+* [cm-10.2-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933487)
 * [cm-10.2-20130926-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23134718111255821)
 * [cm-10.2-20130903-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23060877490004740)
 
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/10/11
+* 主にWi-Fi周りを弄った
+
 2013/10/03
 * 10/03時点での最新ソースコードでビルド
 
