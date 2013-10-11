@@ -14,7 +14,7 @@ If something is wrong, please try another version.
 
 ***
 
-[Experimental] 2013/09/15
+[Experimental] 2013/10/12
 * [HTL22convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935563)
 
 ・カーネルではS2W/hTCロゴボタンを有効化出来るようにしましたが、フロントエンドが無いです。
