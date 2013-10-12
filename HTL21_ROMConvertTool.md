@@ -70,6 +70,7 @@ network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 * cm-10.2では画面回転が効かない不具合があります。(Bug cm-10.2: Rotate can't work.)
 
 * cm-10.2ではスリープ時にバックライトが点灯したままになる不具合があります。(Bug cm-10.2: Backlignt still ON when sleep.)
+
 　電池が極端に減るわけではありません。また、パネルの種類によって挙動が異なるかもしれません。
 
 ### お知らせ
