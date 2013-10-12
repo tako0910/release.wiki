@@ -20,7 +20,7 @@ If something is wrong, please try another version.
 ### これは何？ (What's this?)
 いわゆる、一撃と呼ばれる物です。
 
-CM系の海外版ROMをHTL21(HTC J butterfly)で使えるように変換するツールです。
+CM系海外版(DROID DNA)のROMをHTL21(HTC J butterfly)で使えるように変換するツールです。
 
 現行バージョンでは、Sense系ROMには対応していません。
 
@@ -28,7 +28,7 @@ CM系の海外版ROMをHTL21(HTC J butterfly)で使えるように変換する�
 
 This is ROM converter.
 
-Can convert CM-based ROM for dlx to dlxj(HTL21, HTC J butterfly).
+Can convert CM-based ROM for dlx(DROID DNA) to dlxj(HTL21, HTC J butterfly).
 
 Sense-based ROM can't convert in present version.
 
