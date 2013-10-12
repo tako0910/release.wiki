@@ -1,21 +1,7 @@
 ## [Tool] HTL21 ROM Convert Tool
 ### Download
-新しいバージョンが良いというわけではなく、ROMのリリース日時に近いバージョンを選ぶと良いと思われます。
-
-うまくいかない場合、別のバージョンを試してみてください。
-
-───
-
-It's not always the case that newer version is good.
-
-You should choose nearly the version of ROM.
-
-If something is wrong, please try another version.
-
-***
-
 [Experimental] 2013/10/12
-* （準備中）
+* [HTL21convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935692)
 
 ### これは何？ (What's this?)
 いわゆる、一撃と呼ばれる物です。
