@@ -3,9 +3,11 @@
 ## HTL21 (HTC J butterfly)
 [CyanogenMod](https://github.com/tako0910/release/wiki/HTL21_CyanogenMod)
 
-[AOKP](https://github.com/tako0910/release/wiki/HTL21_AOKP)
+[ROM Convert Tool](https://github.com/tako0910/release/wiki/HTL21_ROMConvertTool)
 
-[P.A.C Man](https://github.com/tako0910/release/wiki/PAC-man)
+[AOKP](https://github.com/tako0910/release/wiki/HTL21_AOKP) (No more updates and remove sometime soon.)
+
+[P.A.C Man](https://github.com/tako0910/release/wiki/PAC-man) (No more updates and remove sometime soon.)
 
 ## HTL22 (HTC J One)
 [CyanogenMod](https://github.com/tako0910/release/wiki/HTL22_CyanogenMod)
