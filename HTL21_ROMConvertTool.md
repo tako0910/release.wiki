@@ -53,7 +53,7 @@ network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 ### 現状の仕様、既知の不具合
 * 日本機能は利用不可。（Japanese original function[NFC, FeliCa, IrDA, etc...] can't work.）
 
-* cm-10.2では画面回転が効かない不具合があります。(Bug cm-10.2: Rotate can't work.)
+* cm-10.2ではセンサが反応しない不具合があります。(Bug cm-10.2: All sensors doesn't work.)
 
 * cm-10.2ではスリープ時にバックライトが点灯したままになる不具合があります。(Bug cm-10.2: Backlignt still ON when sleep.)
 
