@@ -1,4 +1,7 @@
 ## [Tool] HTL21 ROM Convert Tool
+### 重要
+ROMを焼いて電波が掴めなくなった場合、ページ下部のよくある質問を参照してください。
+
 ### Download
 [Experimental] 2013/10/12
 * [HTL21convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935692)
@@ -68,6 +71,16 @@ Ubuntuの場合は、`sudo apt-get install p7zip-full`等で行けると思い�
 
 * LinuxでCan't locate Archive/Zip.pm等と言われる場合は、`sudo cpan -fi Archive::Zip`で
 解消できると思います。
+
+### よくある質問
+
+* SIMが読めなくなった、データ通信が出来ない！ROM戻しても、RUUしてもなおらない！
+
+「設定」→無線とネットワーク欄の「その他」→「モバイルネットワーク」→「CDMA登録」で、
+
+RUIM/SIMとNVが選択肢にあって、もしNVが選択されている場合、RUIM/SIMを選択し、再起動してみてください。
+
+その項目がない場合、私が配布しているCyanogenModの10.1を焼いてみてください。
 
 ### 注意事項
 全ては自己責任でお願いします。
