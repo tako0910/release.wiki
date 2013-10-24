@@ -95,7 +95,7 @@ Ubuntuの場合は、`sudo apt-get install p7zip-full`等で行けると思い�
 * LinuxでCan't locate Archive/Zip.pm等と言われる場合は、`sudo cpan -fi Archive::Zip`で
 解消できると思います。
 
-よくある質問
+### よくある質問
 
 ・SIMが読めなくなった、データ通信が出来ない！ROM戻しても、RUUしてもなおらない！
 
