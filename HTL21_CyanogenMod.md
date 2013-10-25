@@ -38,7 +38,7 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
-2013/10/26
+2013/10/25
 * センサがなおった。
 * build.prop弄らなくてもWCDMA/GSMで使えるようになった（と思う）。
 
