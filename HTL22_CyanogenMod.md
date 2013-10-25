@@ -38,9 +38,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J One
 [Experimental] 
-* [cm-10.2-20131011-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880935492)
+* [cm-10.2-20131025-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23196940996968728)
 
 (Old Versions)
+* [cm-10.2-20131011-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880935492)
 * [cm-10.2-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933487)
 * [cm-10.2-20130926-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23134718111255821)
 * [cm-10.2-20130903-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23060877490004740)
@@ -48,6 +49,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/10/25
+* センサがなおった。
+* build.prop弄らなくてもWCDMA/GSMで使えるようになった（と思う）。
+
 2013/10/11
 * 主にWi-Fi周りを弄った
 
