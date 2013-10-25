@@ -26,9 +26,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J butterfly
 [Experimental] 
-* [cm-10.2-20131011-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23159073880935490)
+* [cm-10.2-20131025-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23196940996968727)
 
 （Old Version)
+* [cm-10.2-20131011-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23159073880935490)
 * [cm-10.2-20131003-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23159073880933473)
 * [cm-10.2-20130926-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23134718111255779)
 * [cm-10.2-20130903-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23060877490004755)
@@ -37,6 +38,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/10/26
+* センサがなおった。
+* build.prop弄らなくてもWCDMA/GSMで使えるようになった（と思う）。
+
 2013/10/11
 * 主にWi-Fi周りを弄った。
 
