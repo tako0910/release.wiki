@@ -38,9 +38,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 
 ## [ROM] CyanogenMod 10.2 for HTC J One
 [Experimental] 
-* [cm-10.2-20131025-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23196940996968728)
+* [cm-10.2-20131122-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291680613)
 
 (Old Versions)
+* [cm-10.2-20131025-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23196940996968728)
 * [cm-10.2-20131011-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880935492)
 * [cm-10.2-20131003-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23159073880933487)
 * [cm-10.2-20130926-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23134718111255821)
@@ -49,6 +50,10 @@ gappsは[gapps-jb-20130301-signed.zip](http://goo.im/gapps/)を導入すればOK
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/11/22
+* HTCロゴが有効化されてない気がしたので、有効にした（つもり）。
+* 電話（相手からの通話音）が聞こえない問題を修正。でもスピーカーにすると聞こえなくなるかも？
+
 2013/10/25
 * センサがなおった。
 * build.prop弄らなくてもWCDMA/GSMで使えるようになった（と思う）。
