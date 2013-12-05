@@ -1,0 +1,50 @@
+## [ROM] CyanogenMod 11 for HTC J butterfly
+[Experimental] 
+* （準備中）
+
+gappsはどれを焼けばいいのかイマイチはっきりしていませんが、とりあえず
+
+[gapps-kk-20131110-artcompatible.zip](http://d-h.st/hSL)を導入すればARTで正常起動できることを確認しています。
+
+(OLD Versions)
+* （なし）
+
+### 重要
+従来のリカバリでは、ROM/gappsのフラッシュに失敗するので、以下のTWRPをお使いください。
+* （準備中）
+
+### Changelog
+●2013/12/06
+* とりあえず公開
+
+### 既知の不具合
+* （随時追記します）
+
+### What works
+* Wi-Fi
+* Bluetooth
+* ART（多分）
+* など、基本的な機能
+
+### What NOT works
+* NFC/FeliCa等の日本機能
+* その他色々
+
+### お知らせ
+・フィードバック大歓迎。[@tako0910](https://twitter.com/tako0910)までどうぞ。
+
+### よくありそうな質問
+・SIMが読めなくなった、データ通信が出来ない！ROM戻しても、RUUしてもなおらない！
+
+「設定」→無線とネットワーク欄の「その他」→「モバイルネットワーク」→「CDMA登録」で、
+
+RUIM/SIMとNVが選択肢にあって、もしNVが選択されている場合、RUIM/SIMを選択し、再起動してみてください。
+
+その項目が存在しない場合は、CyanogenMod10.1を焼いてみてください。
+
+### 注意事項
+完全な人柱版。何があっても責任とりません。
+
+どんな未知の不具合が含まれているか分かりません！
+
+導入は自己責任で。AT YOUR OWN LISK!!
