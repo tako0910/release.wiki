@@ -1,6 +1,6 @@
 ## [ROM] CyanogenMod 11 for HTC J butterfly
 [Experimental] 
-* （準備中）
+* [cm-11-20131206-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23252070760973415)
 
 gappsはどれを焼けばいいのかイマイチはっきりしていませんが、とりあえず
 
@@ -11,7 +11,7 @@ gappsはどれを焼けばいいのかイマイチはっきりしていません
 
 ### 重要
 従来のリカバリでは、ROM/gappsのフラッシュに失敗するので、以下のTWRPをお使いください。
-* （準備中）
+* [openrecovery-twrp-2.6.3.3-dlxj.img](http://www.androidfilehost.com/?fid=23252070760973423)
 
 ### Changelog
 ●2013/12/06
