@@ -1,23 +1,35 @@
 ## [ROM] CyanogenMod 11 for HTC J One
 [Experimental] 
-* [cm-11-20131127-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291682074)
+* [cm-11-20131206-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23252070760973406)
 
 gappsはどれを焼けばいいのかイマイチはっきりしていませんが、とりあえず
 
 [gapps-kk-20131110-artcompatible.zip](http://d-h.st/hSL)を導入すればARTで正常起動できることを確認しています。
 
 (OLD Versions)
+* [cm-11-20131127-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291682074)
 * [cm-11-20131122-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291680612)
 
 ### 重要
 従来のリカバリでは、ROM/gappsのフラッシュに失敗するので、以下のTWRPをお使いください。
 * [openrecovery-twrp-2.6.3.3-m7wlj.img](http://www.androidfilehost.com/?fid=23212708291680616)
 
-ちなみにUSB-OTGは対応させようと頑張りましたが、今のところ動かないようです。
-
-TWRPを初めて作り不安なので、こちらのバグ報告なども同時にお待ちしております。
+USB-OTGは今のところ動きません。
 
 ### Changelog
+●2013/12/06
+* Sweep2Wake/DoubleTap2Wake/Logo2Menu/Logo2Wakeを有効にしました。
+
+設定のためのフロントエンドが無いので、現状はデフォルトから設定を変更する場合、自力でパラメータを変更する必要があります。
+
+http://forum.xda-developers.com/showthread.php?t=2249774
+
+XDAのこのページ辺りが参考になると思います。
+
+* 設定（Settings.apk）にボタン割り当ての項目が追加されました。
+
+* その他、wpa_supplicantのパラメータ等細かいところを色々。
+
 ●2013/11/27
 * 各種ドライバ更新（GPU,touchscreen等）
 
