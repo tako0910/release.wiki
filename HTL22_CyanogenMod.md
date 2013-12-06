@@ -13,6 +13,7 @@
 gappsは[gapps-jb43-20130729-dmd151.zip](http://puu.sh/3OHtv.zip)を導入すればOK
 
 ### Changelog
+2013/12/06
 * 12/06時点での最新ソースコードでビルド
 
 2013/11/22
