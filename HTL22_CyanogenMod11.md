@@ -1,12 +1,13 @@
 ## [ROM] CyanogenMod 11 for HTC J One
 [Experimental] 
-* [cm-11-20131206-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23252070760973406)
+* [cm-11-20140116-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23311191640114337)
 
 gappsはどれを焼けばいいのかイマイチはっきりしていませんが、とりあえず
 
 [gapps-kk-20131110-artcompatible.zip](http://d-h.st/hSL)を導入すればARTで正常起動できることを確認しています。
 
 (OLD Versions)
+* [cm-11-20131206-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23252070760973406)
 * [cm-11-20131127-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291682074)
 * [cm-11-20131122-UNOFFICIAL-m7wlj.zip](http://www.androidfilehost.com/?fid=23212708291680612)
 
@@ -17,6 +18,15 @@ gappsはどれを焼けばいいのかイマイチはっきりしていません
 USB-OTGは今のところ動きません。
 
 ### Changelog
+●2014/01/16
+* S2W/DT2Wとか、前にフロントエンド無いよって書いたけど、Trickster MOD使えば設定できました。
+
+* センサドライバ更新
+
+* 描画が止まってアプリが落ちる問題が多分解決
+
+* au（KDDI)ネットワークで発着信できない問題を修正
+
 ●2013/12/06
 * Sweep2Wake/DoubleTap2Wake/Logo2Menu/Logo2Wakeを有効にしました。
 
