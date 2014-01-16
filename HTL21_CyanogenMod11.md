@@ -1,19 +1,22 @@
 ## [ROM] CyanogenMod 11 for HTC J butterfly
 [Experimental] 
-* [cm-11-20131206-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23252070760973415)
+* [cm-11-20140116-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23311191640114338)
 
 gappsはどれを焼けばいいのかイマイチはっきりしていませんが、とりあえず
 
 [gapps-kk-20131110-artcompatible.zip](http://d-h.st/hSL)を導入すればARTで正常起動できることを確認しています。
 
 (OLD Versions)
-* （なし）
+* [cm-11-20131206-UNOFFICIAL-dlxj.zip](http://www.androidfilehost.com/?fid=23252070760973415)
 
 ### 重要
 従来のリカバリでは、ROM/gappsのフラッシュに失敗するので、以下のTWRPをお使いください。
 * [openrecovery-twrp-2.6.3.3-dlxj.img](http://www.androidfilehost.com/?fid=23252070760973423)
 
 ### Changelog
+●2014/01/16
+* アプリが突然落ちる問題を修正
+
 ●2013/12/06
 * とりあえず公開
 
