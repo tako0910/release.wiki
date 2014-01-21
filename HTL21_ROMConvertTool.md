@@ -3,8 +3,29 @@
 ROMを焼いて電波が掴めなくなった場合、ページ下部のよくある質問を参照してください。
 
 ### Download
-[Experimental] 2013/10/12
+新しいバージョンが良いというわけではなく、ROMのリリース日時に近いバージョンを選ぶと良いと思われます。
+
+うまくいかない場合、別のバージョンを試してみてください。
+
+───
+
+It's not always the case that newer version is good.
+
+You should choose nearly the version(release date) of ROM.
+
+If something is wrong, please try another version.
+
+***
+
+[Experimental]
+* [HTL21convert_20140121.zip](http://www.androidfilehost.com/?fid=23321874045862313)
 * [HTL21convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935692)
+
+●2014/01/21
+* Add CM11 support.
+
+●2013/10/12
+* Initial release.
 
 ### これは何？ (What's this?)
 いわゆる、一撃と呼ばれる物です。
@@ -32,7 +53,9 @@ Sense-based ROM can't convert in present version.
 
 zipfileには変換元となる海外版ROMを指定します。
 
-versionは、Android4.2.2（cm10.1）の場合は42を、Android4.3（cm10.2）の場合は43を指定します。
+versionは、Android4.2.2（cm10.1）の場合は42を、Android4.3.x（cm10.2）の場合は43、
+
+Android4.4.ｘの場合は44を指定します。
 
 networkは、CDMAで使う場合は1を、GSM/WCDMAで使う場合は2を指定します。指定されなかった場合は1が指定されます。
 
@@ -42,7 +65,11 @@ networkは、CDMAで使う場合は1を、GSM/WCDMAで使う場合は2を指定�
 
 zipfile -> rom file path
 
-version -> if Android 4.2.2(cm-10.1), set 42 or Android 4.3(cm-10.2), set 43.
+version -> Android 4.2.2(cm-10.1), set 42
+
+or Android 4.3.x(cm-10.2), set 43.
+
+or Android 4.4.x(cm-10.2), set 44.
 
 network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 (HTL21 is sim-locked, so normal HTL21 device can set only 1.)
