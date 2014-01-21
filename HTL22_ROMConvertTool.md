@@ -11,20 +11,22 @@ ROMを焼いて電波を掴めなくなった人は、ページ下部にある�
 
 It's not always the case that newer version is good.
 
-You should choose nearly the version of ROM.
+You should choose nearly the version(release date) of ROM.
 
 If something is wrong, please try another version.
 
 ***
 
-[Experimental] 2013/12/14
+[Experimental]
+* [HTL22convert_20140121.zip](http://www.androidfilehost.com/?fid=23321874045862314)
 * [HTL22convert_20131214.zip](http://www.androidfilehost.com/?fid=23269279319195848)
-
-(Another Version)
 * [HTL22convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935563)
 * [HTL22convert_20130915.zip](http://www.androidfilehost.com/?fid=23134718111252948)
 * [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
 * [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)　[20130815, Ver0.01]
+
+●2014/01/21
+* Add CM11 Support.
 
 ### これは何？ (What's this?)
 いわゆる、一撃と呼ばれる物です。
@@ -52,7 +54,9 @@ Sense-based ROM can't convert in present version.
 
 zipfileには変換元となる海外版ROMを指定します。
 
-versionは、Android4.2.2（cm10.1）の場合は42を、Android4.3（cm10.2）の場合は43を指定します。
+versionは、Android4.2.2（cm10.1）の場合は42を、Android4.3.x（cm10.2）の場合は43を、
+
+Android4.4.xの場合は44を指定します。
 
 networkは、CDMAで使う場合は1を、GSM/WCDMAで使う場合は2を指定します。指定されなかった場合は1が指定されます。
 
@@ -62,7 +66,11 @@ networkは、CDMAで使う場合は1を、GSM/WCDMAで使う場合は2を指定�
 
 zipfile -> rom file path
 
-version -> if Android 4.2.2(cm-10.1), set 42 or Android 4.3(cm-10.2), set 43.
+version -> if Android 4.2.2(cm-10.1),set 42
+
+or Android 4.3.x(cm-10.2), set 43.
+
+or Android 4.4.x(cm-11.0), set 44.
 
 network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 (HTL22 is sim-locked, so normal HTL22 device can set only 1.)
