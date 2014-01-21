@@ -69,7 +69,7 @@ version -> Android 4.2.2(cm-10.1), set 42
 
 or Android 4.3.x(cm-10.2), set 43.
 
-or Android 4.4.x(cm-10.2), set 44.
+or Android 4.4.x(cm-11.0), set 44.
 
 network -> if you use CDMA, set 1 or GSM/WCDMA, set 2.
 (HTL21 is sim-locked, so normal HTL21 device can set only 1.)
