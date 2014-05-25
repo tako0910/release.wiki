@@ -18,12 +18,16 @@ If something is wrong, please try another version.
 ***
 
 [Experimental]
+* [HTL22convert_20140525.zip](http://www.androidfilehost.com/?fid=23501681358537833)
 * [HTL22convert_20140121.zip](http://www.androidfilehost.com/?fid=23321874045862314)
 * [HTL22convert_20131214.zip](http://www.androidfilehost.com/?fid=23269279319195848)
 * [HTL22convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935563)
 * [HTL22convert_20130915.zip](http://www.androidfilehost.com/?fid=23134718111252948)
 * [HTL22convert_20130908.zip](http://www.androidfilehost.com/?fid=23125694133305718)
 * [HTL22convert.zip](http://www.androidfilehost.com/?fid=23060877489999768)　[20130815, Ver0.01]
+
+●2014/05/25
+* Base kernel changed.
 
 ●2014/01/21
 * Add CM11 Support.
