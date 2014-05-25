@@ -18,8 +18,12 @@ If something is wrong, please try another version.
 ***
 
 [Experimental]
+* [HTL21convert_20140525.zip](http://www.androidfilehost.com/?fid=23501681358537832)
 * [HTL21convert_20140121.zip](http://www.androidfilehost.com/?fid=23321874045862313)
 * [HTL21convert_20131012.zip](http://www.androidfilehost.com/?fid=23159073880935692)
+
+●2014/05/25
+* latest kernel at 5/25.
 
 ●2014/01/21
 * Add CM11 support.
