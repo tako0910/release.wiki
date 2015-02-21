@@ -13,3 +13,5 @@
 [CyanogenMod(11)](https://github.com/tako0910/release/wiki/HTL22_CyanogenMod11)
 
 [ROM Convert Tool](https://github.com/tako0910/release/wiki/HTL22_ROMConvertTool)
+
+[MultiRom](https://github.com/tako0910/release/wiki/HTL22_MultiROM)
