@@ -1,4 +1,11 @@
-ビルド済みカーネルやROM等を公開予定。
+The following contents are outdated!
+
+Please check this site to find my ROMs...
+
+https://www.androidfilehost.com/?w=devices&uid=22926241640219927
+
+***
+
 
 ## HTL21 (HTC J butterfly)
 [CyanogenMod(10.1/10.2)](https://github.com/tako0910/release/wiki/HTL21_CyanogenMod)
